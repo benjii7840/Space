@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Bellefair&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-barlow-condensed: "Barlow Condensed", sans-serif;
+  --font-bellefair: "Bellefair", serif;
+
+  --background-home: url("./assets/home/background-home-desktop.jpg");
+  --background-destination: url("./assets/destination/background-destination-desktop.jpg");
+  --background-crew: url("./assets/crew/background-crew-desktop.jpg");
+  --background-technology: url("./assets/technology/background-technology-desktop.jpg");
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  height: 100%;
+}
+
+body {
+  color: white;
+  font-family: "Barlow Condensed", sans-serif;
+}
